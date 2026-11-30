@@ -18,15 +18,43 @@ The folder contains `SKILL.md`. Installation support and locations vary by agent
 
 ### Access options
 
-1. **Agent's built-in browser:** Use CollabOS and Discord web inside the agent. Hosted/cloud browsers are supported when available.
-2. **Your local browser:** Use your chosen browser/profile for both websites.
+1. **Agent's built-in browser:** Use CollabOS inside the agent; use Discord web there too when needed. Hosted/cloud browsers are supported when available.
+2. **Your local browser:** Use your chosen browser/profile for CollabOS and any source or destination websites you authorize.
 3. **Desktop apps plus browser:** Use Discord desktop and your chosen browser for CollabOS.
 
 The agent needs browser-control or computer-use tools; this skill does not supply them. Sign in securely to your own accounts. Your CollabOS account needs raffle-creation permission and Raffle Operations access in the intended workspace. Never put passwords, session tokens, or private keys in the skill or installation prompt.
 
 ### Use
 
-> Use your built-in browser. Run the project in this Discord message for my workspace: 5 GTD spots using [first saved template name] and 15 GTD spots using [second saved template name]. Use the project's stated duration. Copy all links and send them back to this conversation.
+Give the agent your community, saved template names, allocation types, spot counts, and duration. Project instructions can come from X, Discord, a document, or anywhere else.
+
+#### Paste instructions into the AI chat
+
+> Use your built-in browser for CollabOS. Run this project for [community]: 5 GTD spots using [first saved template name] and 15 GTD spots using [second saved template name], for 24 hours. Here are the project instructions copied from X: [paste instructions].
+
+No Discord login is required for this workflow. After launching, the agent uses **Copy all links** and returns the links in your AI chat automatically.
+
+#### Let the agent read Discord
+
+Sign in to Discord through your agent's browser or authorize your preferred Discord app. Then supply a message link:
+
+> Read the project instructions at [Discord message link]. Run 10 GTD spots for [community] using [saved template name], for 24 hours.
+
+Or identify the conversation and project:
+
+> Read the latest instructions for [project] in [Discord conversation]. Run 10 GTD spots for [community] using [saved template name], for 24 hours.
+
+The agent asks if the relevant conversation or project is ambiguous. You can also supply an X post or project-document link; if the source is inaccessible, paste the instructions instead.
+
+#### Where the links go
+
+**By default, all created raffle links come back to you in the AI chat.** You do not need to ask the agent to copy them. Reading instructions from Discord or X does not automatically authorize posting there.
+
+To send them elsewhere, add an explicit destination:
+
+> Copy all links and send them to [destination Discord chat].
+
+If the source Discord chat is unambiguous, you can say “send the links back to the source Discord chat.” Without access to the requested destination, the agent returns the links to you and reports that external delivery is incomplete.
 
 #### Multiple communities on CollabOS Native
 
@@ -44,6 +72,6 @@ Specify the provider for each community, along with the allocation and duration.
 
 **Current scope:** This example shows how to express a multi-provider request. The published skill currently covers CollabOS Native only; Alphabot and Tessera execution guidance has not been added yet. The agent must explain that limitation rather than substitute providers or claim the skill supports them. A multi-provider workflow also requires management access and the relevant provider connection for each community.
 
-Replace the template names and allocations with your community's actual setup. Managers can supply pasted instructions instead of granting Discord access. Without destination-chat access, the agent returns the links to the manager.
+Replace template names, allocations, sources, and destinations with your actual setup. Only sign in to the services needed for your chosen workflow.
 
 This skill covers creation and launch. It does not draw winners or submit winner sheets. Basic file checks have been performed; compatibility depends on the agent and has not been verified across every product.
