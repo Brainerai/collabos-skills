@@ -28,6 +28,22 @@ The agent needs browser-control or computer-use tools; this skill does not suppl
 
 > Use your built-in browser. Run the project in this Discord message for my workspace: 5 GTD spots using [first saved template name] and 15 GTD spots using [second saved template name]. Use the project's stated duration. Copy all links and send them back to this conversation.
 
+#### Multiple communities on CollabOS Native
+
+List each community separately, with its saved template names, allocation types, spot counts, and duration:
+
+> Use your built-in browser. Run the project from [Discord message link] on CollabOS Native for [Community A]: 5 GTD spots using [A's first saved template] and 15 GTD spots using [A's second saved template], for 24 hours. For [Community B]: 10 GTD spots using [B's saved template], for 48 hours. Copy all created links and send them to [destination Discord chat].
+
+Template names belong to their community; the agent must not assume that different communities share the same templates. Specify the duration per raffle if raffles within one community need different closing times.
+
+#### Requests involving multiple providers
+
+Specify the provider for each community, along with the allocation and duration. For example:
+
+> Run the project from [Discord message link] for [Community A] on Alphabot: 10 GTD spots for 24 hours; [Community B] on Tessera: 20 FCFS spots for 48 hours; and [Community C] on CollabOS Native: 5 GTD spots using [C's saved template] for 24 hours. Send all successful raffle links to [destination Discord chat].
+
+**Current scope:** This example shows how to express a multi-provider request. The published skill currently covers CollabOS Native only; Alphabot and Tessera execution guidance has not been added yet. The agent must explain that limitation rather than substitute providers or claim the skill supports them. A multi-provider workflow also requires management access and the relevant provider connection for each community.
+
 Replace the template names and allocations with your community's actual setup. Managers can supply pasted instructions instead of granting Discord access. Without destination-chat access, the agent returns the links to the manager.
 
 This skill covers creation and launch. It does not draw winners or submit winner sheets. Basic file checks have been performed; compatibility depends on the agent and has not been verified across every product.
